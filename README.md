@@ -1,4 +1,4 @@
-# 中村 悠佑
+# 山城　祐樹
 
 ### ITカレッジ沖縄 | 情報工学コース 2年
 
@@ -57,9 +57,9 @@
 
 ## 制作実績
 
-### 映画レビューサイト
+### エラー解決アプリ
 
-Next.jsの課題制作として、映画のレビューを投稿・閲覧できるWebサイトを開発しました。
+Next.jsの課題制作として、エラー解決アプリを開発しました。
 
 - 使用技術: TypeScript / Next.js / microCMS
-- GitHub: https://github.com/itc-s25006/movie-review
+- GitHub: https://github.com/itc-s25011/BugNote
